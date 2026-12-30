@@ -1,105 +1,209 @@
-﻿"Layout / 배치","Stage / 시기","Room","공간","Budget KRW / 실속","Medium KRW / 중급","High-end KRW / 고급","Scope / 범위"
-"A","4 & 2 / 4세 · 2세","Older child · 4","첫째 · 4세","266000","393000","393000","Priced goods only / 가격이 반영된 상품만"
-"A","4 & 2 / 4세 · 2세","Younger child · 2","둘째 · 2세","266000","393000","393000","Priced goods only / 가격이 반영된 상품만"
-"A","4 & 2 / 4세 · 2세","Parents","부부 침실","631900","771900","1061900","Priced goods only / 가격이 반영된 상품만"
-"A","4 & 2 / 4세 · 2세","TV lounge","TV 거실","410600","594700","1381900","Priced goods only / 가격이 반영된 상품만"
-"A","4 & 2 / 4세 · 2세","Kitchen","주방","146500","146500","675000","Priced goods only / 가격이 반영된 상품만"
-"A","4 & 2 / 4세 · 2세","Entry","현관","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","4 & 2 / 4세 · 2세","Shared bath","공용 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","4 & 2 / 4세 · 2세","Second bath","부부 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","4 & 2 / 4세 · 2세","Utility","다용도실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","4 & 2 / 4세 · 2세","Hallway","복도","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","4 & 2 / 4세 · 2세","Balcony","발코니","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","4 & 2 / 4세 · 2세","Service bay","실외기실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","4 & 2 / 4세 · 2세","All rooms","전체 공간","1721000","2299100","3904800","Excludes custom work, current child sleep setups, optional alternatives, delivery and fitting / 맞춤 제작, 유아 침대, 대안 상품, 배송 및 설치 별도"
-"B","4 & 2 / 4세 · 2세","Shared bedroom","두 아이","169000","169000","169000","Priced goods only / 가격이 반영된 상품만"
-"B","4 & 2 / 4세 · 2세","Playroom","놀이방","385900","385900","385900","Priced goods only / 가격이 반영된 상품만"
-"B","4 & 2 / 4세 · 2세","Parents","부부 침실","565900","705900","995900","Priced goods only / 가격이 반영된 상품만"
-"B","4 & 2 / 4세 · 2세","Conversation room","가족 거실","810200","994200","1814500","Priced goods only / 가격이 반영된 상품만"
-"B","4 & 2 / 4세 · 2세","Kitchen","주방","146500","146500","675000","Priced goods only / 가격이 반영된 상품만"
-"B","4 & 2 / 4세 · 2세","Entry","현관","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","4 & 2 / 4세 · 2세","Shared bath","공용 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","4 & 2 / 4세 · 2세","Second bath","부부 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","4 & 2 / 4세 · 2세","Utility","다용도실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","4 & 2 / 4세 · 2세","Hallway","복도","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","4 & 2 / 4세 · 2세","Balcony","발코니","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","4 & 2 / 4세 · 2세","Service bay","실외기실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","4 & 2 / 4세 · 2세","All rooms","전체 공간","2077500","2401500","4040300","Excludes custom work, current child sleep setups, optional alternatives, delivery and fitting / 맞춤 제작, 유아 침대, 대안 상품, 배송 및 설치 별도"
-"C","4 & 2 / 4세 · 2세","Older child · 4","첫째 · 4세","306000","306000","306000","Priced goods only / 가격이 반영된 상품만"
-"C","4 & 2 / 4세 · 2세","Younger child · 2","둘째 · 2세","306000","306000","306000","Priced goods only / 가격이 반영된 상품만"
-"C","4 & 2 / 4세 · 2세","Parents","부부 침실","593800","733800","1023800","Priced goods only / 가격이 반영된 상품만"
-"C","4 & 2 / 4세 · 2세","Library & dining","도서관 겸 식당","884900","998700","1445100","Priced goods only / 가격이 반영된 상품만"
-"C","4 & 2 / 4세 · 2세","Kitchen","주방","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","4 & 2 / 4세 · 2세","Entry","현관","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","4 & 2 / 4세 · 2세","Shared bath","공용 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","4 & 2 / 4세 · 2세","Second bath","부부 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","4 & 2 / 4세 · 2세","Utility","다용도실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","4 & 2 / 4세 · 2세","Hallway","복도","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","4 & 2 / 4세 · 2세","Balcony","발코니","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","4 & 2 / 4세 · 2세","Service bay","실외기실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","4 & 2 / 4세 · 2세","All rooms","전체 공간","2090700","2344500","3080900","Excludes custom work, current child sleep setups, optional alternatives, delivery and fitting / 맞춤 제작, 유아 침대, 대안 상품, 배송 및 설치 별도"
-"D","4 & 2 / 4세 · 2세","Parents","부부 침실","555900","695900","985900","Priced goods only / 가격이 반영된 상품만"
-"D","4 & 2 / 4세 · 2세","Dressing room","가족 옷방","732900","732900","732900","Priced goods only / 가격이 반영된 상품만"
-"D","4 & 2 / 4세 · 2세","Shared bedroom","두 아이","169000","169000","169000","Priced goods only / 가격이 반영된 상품만"
-"D","4 & 2 / 4세 · 2세","Work & play","일과 놀이","253000","314800","587000","Priced goods only / 가격이 반영된 상품만"
-"D","4 & 2 / 4세 · 2세","Kitchen","주방","146500","146500","675000","Priced goods only / 가격이 반영된 상품만"
-"D","4 & 2 / 4세 · 2세","Entry","현관","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","4 & 2 / 4세 · 2세","Shared bath","공용 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","4 & 2 / 4세 · 2세","Second bath","부부 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","4 & 2 / 4세 · 2세","Utility","다용도실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","4 & 2 / 4세 · 2세","Hallway","복도","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","4 & 2 / 4세 · 2세","Balcony","발코니","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","4 & 2 / 4세 · 2세","Service bay","실외기실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","4 & 2 / 4세 · 2세","All rooms","전체 공간","1857300","2059100","3149800","Excludes custom work, current child sleep setups, optional alternatives, delivery and fitting / 맞춤 제작, 유아 침대, 대안 상품, 배송 및 설치 별도"
-"A","School years / 학령기","Older child","첫째 방","620800","878700","1231900","Priced goods only / 가격이 반영된 상품만"
-"A","School years / 학령기","Younger child","둘째 방","620800","878700","1231900","Priced goods only / 가격이 반영된 상품만"
-"A","School years / 학령기","Parents","부부 침실","631900","771900","1061900","Priced goods only / 가격이 반영된 상품만"
-"A","School years / 학령기","TV lounge","TV 거실","410600","594700","1381900","Priced goods only / 가격이 반영된 상품만"
-"A","School years / 학령기","Kitchen","주방","146500","146500","675000","Priced goods only / 가격이 반영된 상품만"
-"A","School years / 학령기","Entry","현관","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","School years / 학령기","Shared bath","공용 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","School years / 학령기","Second bath","부부 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","School years / 학령기","Utility","다용도실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","School years / 학령기","Hallway","복도","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","School years / 학령기","Balcony","발코니","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","School years / 학령기","Service bay","실외기실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"A","School years / 학령기","All rooms","전체 공간","2430600","3270500","5582600","Excludes custom work, current child sleep setups, optional alternatives, delivery and fitting / 맞춤 제작, 유아 침대, 대안 상품, 배송 및 설치 별도"
-"B","School years / 학령기","Twin bedroom","두 딸의 침실","744700","882900","1242900","Priced goods only / 가격이 반영된 상품만"
-"B","School years / 학령기","Study & clothes","공부방 겸 옷방","467800","591400","937800","Priced goods only / 가격이 반영된 상품만"
-"B","School years / 학령기","Parents","부부 침실","565900","705900","995900","Priced goods only / 가격이 반영된 상품만"
-"B","School years / 학령기","Conversation room","대화 중심 거실","810200","994200","1814500","Priced goods only / 가격이 반영된 상품만"
-"B","School years / 학령기","Kitchen","주방","146500","146500","675000","Priced goods only / 가격이 반영된 상품만"
-"B","School years / 학령기","Entry","현관","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","School years / 학령기","Shared bath","공용 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","School years / 학령기","Second bath","부부 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","School years / 학령기","Utility","다용도실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","School years / 학령기","Hallway","복도","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","School years / 학령기","Balcony","발코니","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","School years / 학령기","Service bay","실외기실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"B","School years / 학령기","All rooms","전체 공간","2735100","3320900","5666100","Excludes custom work, current child sleep setups, optional alternatives, delivery and fitting / 맞춤 제작, 유아 침대, 대안 상품, 배송 및 설치 별도"
-"C","School years / 학령기","Older child","첫째 방","679800","778900","1088000","Priced goods only / 가격이 반영된 상품만"
-"C","School years / 학령기","Younger child","둘째 방","679800","778900","1088000","Priced goods only / 가격이 반영된 상품만"
-"C","School years / 학령기","Parents","부부 침실","593800","733800","1023800","Priced goods only / 가격이 반영된 상품만"
-"C","School years / 학령기","Library & dining","도서관 겸 식당","884900","998700","1445100","Priced goods only / 가격이 반영된 상품만"
-"C","School years / 학령기","Kitchen","주방","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","School years / 학령기","Entry","현관","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","School years / 학령기","Shared bath","공용 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","School years / 학령기","Second bath","부부 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","School years / 학령기","Utility","다용도실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","School years / 학령기","Hallway","복도","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","School years / 학령기","Balcony","발코니","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","School years / 학령기","Service bay","실외기실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"C","School years / 학령기","All rooms","전체 공간","2838300","3290300","4644900","Excludes custom work, current child sleep setups, optional alternatives, delivery and fitting / 맞춤 제작, 유아 침대, 대안 상품, 배송 및 설치 별도"
-"D","School years / 학령기","Parents","부부 침실","555900","695900","985900","Priced goods only / 가격이 반영된 상품만"
-"D","School years / 학령기","Dressing room","가족 옷방","732900","732900","732900","Priced goods only / 가격이 반영된 상품만"
-"D","School years / 학령기","Twin bedroom","두 딸의 침실","744700","882900","1242900","Priced goods only / 가격이 반영된 상품만"
-"D","School years / 학령기","Work & lounge","공부하는 거실","726700","850300","1295700","Priced goods only / 가격이 반영된 상품만"
-"D","School years / 학령기","Kitchen","주방","146500","146500","675000","Priced goods only / 가격이 반영된 상품만"
-"D","School years / 학령기","Entry","현관","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","School years / 학령기","Shared bath","공용 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","School years / 학령기","Second bath","부부 욕실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","School years / 학령기","Utility","다용도실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","School years / 학령기","Hallway","복도","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","School years / 학령기","Balcony","발코니","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","School years / 학령기","Service bay","실외기실","0","0","0","Priced goods only / 가격이 반영된 상품만"
-"D","School years / 학령기","All rooms","전체 공간","2906700","3308500","4932400","Excludes custom work, current child sleep setups, optional alternatives, delivery and fitting / 맞춤 제작, 유아 침대, 대안 상품, 배송 및 설치 별도"
+﻿Language,Stage,Layout,Room,Budget (KRW),Medium (KRW),High-end (KRW),Scope
+en,Ages 4 and 2,A,Bedroom 2,266000,393000,393000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,A,Bedroom 3,266000,393000,393000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,A,Bedroom 1,800900,940900,1230900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,A,Living room,500500,684600,1471800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,A,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,A,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,A,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,A,En-suite,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,A,Utility room,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,A,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,A,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,A,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,A,Apartment subtotal,1979900,2558000,4163700,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,B,Bedroom 2,169000,169000,169000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,B,Bedroom 3,385900,385900,385900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,B,Bedroom 1,734900,874900,1164900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,B,Living room,810200,994200,1814500,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,B,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,B,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,B,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,B,En-suite,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,B,Utility room,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,B,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,B,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,B,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,B,Apartment subtotal,2246500,2570500,4209300,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,C,Bedroom 2,306000,306000,306000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,C,Bedroom 3,306000,306000,306000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,C,Bedroom 1,593800,733800,1023800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,C,Living room,884900,998700,1445100,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,C,Kitchen,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,C,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,C,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,C,En-suite,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,C,Utility room,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,C,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,C,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,C,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,C,Apartment subtotal,2090700,2344500,3080900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,D,Bedroom 2,555900,695900,985900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,D,Bedroom 3,732900,732900,732900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,D,Bedroom 1,169000,169000,169000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,D,Living room,253000,314800,587000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,D,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,D,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,D,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,D,En-suite,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,D,Utility room,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,D,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,D,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,D,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,Ages 4 and 2,D,Apartment subtotal,1857300,2059100,3149800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,School years,A,Bedroom 2,620800,878700,1231900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,A,Bedroom 3,620800,878700,1231900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,A,Bedroom 1,800900,940900,1230900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,A,Living room,500500,684600,1471800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,A,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,A,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,A,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,A,En-suite,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,A,Utility room,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,A,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,A,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,A,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,A,Apartment subtotal,2689500,3529400,5841500,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,B,Bedroom 2,744700,882900,1242900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,B,Bedroom 3,467800,591400,937800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,B,Bedroom 1,734900,874900,1164900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,B,Living room,810200,994200,1814500,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,B,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,B,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,B,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,B,En-suite,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,B,Utility room,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,B,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,B,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,B,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,B,Apartment subtotal,2904100,3489900,5835100,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,C,Bedroom 2,707700,806800,1115900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,C,Bedroom 3,707700,806800,1115900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,C,Bedroom 1,593800,733800,1023800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,C,Living room,884900,998700,1445100,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,C,Kitchen,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,C,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,C,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,C,En-suite,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,C,Utility room,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,C,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,C,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,C,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,C,Apartment subtotal,2894100,3346100,4700700,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,D,Bedroom 2,555900,695900,985900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,D,Bedroom 3,744700,882900,1242900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,D,Bedroom 1,832800,832800,832800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,D,Living room,726700,850300,1295700,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,D,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+en,School years,D,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,D,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,D,En-suite,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,D,Utility room,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,D,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,D,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,D,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
+en,School years,D,Apartment subtotal,3006600,3408400,5032300,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
+ko,4세와 2세,A,침실 2,266000,393000,393000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,A,침실 3,266000,393000,393000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,A,침실 1,800900,940900,1230900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,A,거실,500500,684600,1471800,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,A,주방,146500,146500,675000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,A,현관,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,A,공용 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,A,부부 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,A,다용도실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,A,복도,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,A,발코니,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,A,실외기실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,A,전체 소계,1979900,2558000,4163700,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,B,침실 2,169000,169000,169000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,B,침실 3,385900,385900,385900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,B,침실 1,734900,874900,1164900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,B,거실,810200,994200,1814500,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,B,주방,146500,146500,675000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,B,현관,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,B,공용 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,B,부부 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,B,다용도실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,B,복도,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,B,발코니,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,B,실외기실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,B,전체 소계,2246500,2570500,4209300,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,C,침실 2,306000,306000,306000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,C,침실 3,306000,306000,306000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,C,침실 1,593800,733800,1023800,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,C,거실,884900,998700,1445100,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,C,주방,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,C,현관,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,C,공용 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,C,부부 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,C,다용도실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,C,복도,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,C,발코니,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,C,실외기실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,C,전체 소계,2090700,2344500,3080900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,D,침실 2,555900,695900,985900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,D,침실 3,732900,732900,732900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,D,침실 1,169000,169000,169000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,D,거실,253000,314800,587000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,D,주방,146500,146500,675000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,D,현관,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,D,공용 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,D,부부 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,D,다용도실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,D,복도,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,D,발코니,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,D,실외기실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,4세와 2세,D,전체 소계,1857300,2059100,3149800,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,학령기,A,침실 2,620800,878700,1231900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,A,침실 3,620800,878700,1231900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,A,침실 1,800900,940900,1230900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,A,거실,500500,684600,1471800,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,A,주방,146500,146500,675000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,A,현관,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,A,공용 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,A,부부 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,A,다용도실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,A,복도,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,A,발코니,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,A,실외기실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,A,전체 소계,2689500,3529400,5841500,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,B,침실 2,744700,882900,1242900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,B,침실 3,467800,591400,937800,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,B,침실 1,734900,874900,1164900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,B,거실,810200,994200,1814500,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,B,주방,146500,146500,675000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,B,현관,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,B,공용 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,B,부부 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,B,다용도실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,B,복도,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,B,발코니,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,B,실외기실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,B,전체 소계,2904100,3489900,5835100,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,C,침실 2,707700,806800,1115900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,C,침실 3,707700,806800,1115900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,C,침실 1,593800,733800,1023800,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,C,거실,884900,998700,1445100,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,C,주방,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,C,현관,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,C,공용 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,C,부부 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,C,다용도실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,C,복도,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,C,발코니,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,C,실외기실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,C,전체 소계,2894100,3346100,4700700,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,D,침실 2,555900,695900,985900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,D,침실 3,744700,882900,1242900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,D,침실 1,832800,832800,832800,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,D,거실,726700,850300,1295700,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,D,주방,146500,146500,675000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
+ko,학령기,D,현관,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,D,공용 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,D,부부 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,D,다용도실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,D,복도,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,D,발코니,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,D,실외기실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
+ko,학령기,D,전체 소계,3006600,3408400,5032300,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
