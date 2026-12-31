@@ -1,9 +1,9 @@
 ﻿Language,Stage,Layout,Room,Budget (KRW),Medium (KRW),High-end (KRW),Scope
-en,Ages 4 and 2,A,Bedroom 2,266000,393000,393000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-en,Ages 4 and 2,A,Bedroom 3,266000,393000,393000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-en,Ages 4 and 2,A,Bedroom 1,800900,940900,1230900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-en,Ages 4 and 2,A,Living room,500500,684600,1471800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-en,Ages 4 and 2,A,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,A,Bedroom 2,266000,393000,393000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+en,Ages 4 and 2,A,Bedroom 3,266000,393000,393000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+en,Ages 4 and 2,A,Bedroom 1,800900,940900,1230900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+en,Ages 4 and 2,A,Living room,500500,684600,1471800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+en,Ages 4 and 2,A,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
 en,Ages 4 and 2,A,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,Ages 4 and 2,A,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,Ages 4 and 2,A,En-suite,0,0,0,No priced items. Existing fixtures and optional goods excluded.
@@ -11,12 +11,12 @@ en,Ages 4 and 2,A,Utility room,0,0,0,No priced items. Existing fixtures and opti
 en,Ages 4 and 2,A,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,Ages 4 and 2,A,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,Ages 4 and 2,A,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
-en,Ages 4 and 2,A,Apartment subtotal,1979900,2558000,4163700,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-en,Ages 4 and 2,B,Bedroom 2,169000,169000,169000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-en,Ages 4 and 2,B,Bedroom 3,385900,385900,385900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-en,Ages 4 and 2,B,Bedroom 1,734900,874900,1164900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-en,Ages 4 and 2,B,Living room,810200,994200,1814500,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-en,Ages 4 and 2,B,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,A,Apartment subtotal,1979900,2558000,4163700,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+en,Ages 4 and 2,B,Bedroom 2,169000,169000,169000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+en,Ages 4 and 2,B,Bedroom 3,385900,385900,385900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+en,Ages 4 and 2,B,Bedroom 1,734900,874900,1164900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+en,Ages 4 and 2,B,Living room,810200,994200,1814500,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+en,Ages 4 and 2,B,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
 en,Ages 4 and 2,B,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,Ages 4 and 2,B,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,Ages 4 and 2,B,En-suite,0,0,0,No priced items. Existing fixtures and optional goods excluded.
@@ -24,11 +24,11 @@ en,Ages 4 and 2,B,Utility room,0,0,0,No priced items. Existing fixtures and opti
 en,Ages 4 and 2,B,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,Ages 4 and 2,B,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,Ages 4 and 2,B,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
-en,Ages 4 and 2,B,Apartment subtotal,2246500,2570500,4209300,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-en,Ages 4 and 2,C,Bedroom 2,306000,306000,306000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-en,Ages 4 and 2,C,Bedroom 3,306000,306000,306000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-en,Ages 4 and 2,C,Bedroom 1,593800,733800,1023800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-en,Ages 4 and 2,C,Living room,884900,998700,1445100,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,B,Apartment subtotal,2246500,2570500,4209300,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+en,Ages 4 and 2,C,Bedroom 2,306000,306000,306000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+en,Ages 4 and 2,C,Bedroom 3,306000,306000,306000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+en,Ages 4 and 2,C,Bedroom 1,593800,733800,1023800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+en,Ages 4 and 2,C,Living room,884900,998700,1445100,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
 en,Ages 4 and 2,C,Kitchen,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,Ages 4 and 2,C,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,Ages 4 and 2,C,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
@@ -37,7 +37,7 @@ en,Ages 4 and 2,C,Utility room,0,0,0,No priced items. Existing fixtures and opti
 en,Ages 4 and 2,C,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,Ages 4 and 2,C,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,Ages 4 and 2,C,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
-en,Ages 4 and 2,C,Apartment subtotal,2090700,2344500,3080900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+en,Ages 4 and 2,C,Apartment subtotal,2090700,2344500,3080900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
 en,School years,A,Bedroom 2,620800,878700,1231900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
 en,School years,A,Bedroom 3,620800,878700,1231900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
 en,School years,A,Bedroom 1,800900,940900,1230900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
@@ -77,11 +77,11 @@ en,School years,C,Hall,0,0,0,No priced items. Existing fixtures and optional goo
 en,School years,C,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,School years,C,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 en,School years,C,Apartment subtotal,2894100,3346100,4700700,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives."
-ko,4세와 2세,A,침실 2,266000,393000,393000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
-ko,4세와 2세,A,침실 3,266000,393000,393000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
-ko,4세와 2세,A,침실 1,800900,940900,1230900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
-ko,4세와 2세,A,거실,500500,684600,1471800,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
-ko,4세와 2세,A,주방,146500,146500,675000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,A,침실 2,266000,393000,393000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
+ko,4세와 2세,A,침실 3,266000,393000,393000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
+ko,4세와 2세,A,침실 1,800900,940900,1230900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
+ko,4세와 2세,A,거실,500500,684600,1471800,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
+ko,4세와 2세,A,주방,146500,146500,675000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
 ko,4세와 2세,A,현관,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
 ko,4세와 2세,A,공용 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
 ko,4세와 2세,A,부부 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
@@ -89,12 +89,12 @@ ko,4세와 2세,A,다용도실,0,0,0,예산에 산입한 품목이 없습니다.
 ko,4세와 2세,A,복도,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
 ko,4세와 2세,A,발코니,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
 ko,4세와 2세,A,실외기실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
-ko,4세와 2세,A,전체 소계,1979900,2558000,4163700,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
-ko,4세와 2세,B,침실 2,169000,169000,169000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
-ko,4세와 2세,B,침실 3,385900,385900,385900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
-ko,4세와 2세,B,침실 1,734900,874900,1164900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
-ko,4세와 2세,B,거실,810200,994200,1814500,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
-ko,4세와 2세,B,주방,146500,146500,675000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,A,전체 소계,1979900,2558000,4163700,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
+ko,4세와 2세,B,침실 2,169000,169000,169000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
+ko,4세와 2세,B,침실 3,385900,385900,385900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
+ko,4세와 2세,B,침실 1,734900,874900,1164900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
+ko,4세와 2세,B,거실,810200,994200,1814500,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
+ko,4세와 2세,B,주방,146500,146500,675000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
 ko,4세와 2세,B,현관,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
 ko,4세와 2세,B,공용 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
 ko,4세와 2세,B,부부 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
@@ -102,11 +102,11 @@ ko,4세와 2세,B,다용도실,0,0,0,예산에 산입한 품목이 없습니다.
 ko,4세와 2세,B,복도,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
 ko,4세와 2세,B,발코니,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
 ko,4세와 2세,B,실외기실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
-ko,4세와 2세,B,전체 소계,2246500,2570500,4209300,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
-ko,4세와 2세,C,침실 2,306000,306000,306000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
-ko,4세와 2세,C,침실 3,306000,306000,306000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
-ko,4세와 2세,C,침실 1,593800,733800,1023800,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
-ko,4세와 2세,C,거실,884900,998700,1445100,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,B,전체 소계,2246500,2570500,4209300,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
+ko,4세와 2세,C,침실 2,306000,306000,306000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
+ko,4세와 2세,C,침실 3,306000,306000,306000,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
+ko,4세와 2세,C,침실 1,593800,733800,1023800,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
+ko,4세와 2세,C,거실,884900,998700,1445100,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
 ko,4세와 2세,C,주방,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
 ko,4세와 2세,C,현관,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
 ko,4세와 2세,C,공용 욕실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
@@ -115,7 +115,7 @@ ko,4세와 2세,C,다용도실,0,0,0,예산에 산입한 품목이 없습니다.
 ko,4세와 2세,C,복도,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
 ko,4세와 2세,C,발코니,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
 ko,4세와 2세,C,실외기실,0,0,0,예산에 산입한 품목이 없습니다. 기존 설비와 선택 제품은 제외합니다.
-ko,4세와 2세,C,전체 소계,2090700,2344500,3080900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 유아용침대, 어린이용침대와 해당 침구는 가족 확인 전이므로 제외합니다."
+ko,4세와 2세,C,전체 소계,2090700,2344500,3080900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다. 저상형 토들러 침대, 주니어 침대와 해당 침구는 가족 확인 전이므로 별도로 표시합니다."
 ko,학령기,A,침실 2,620800,878700,1231900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
 ko,학령기,A,침실 3,620800,878700,1231900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."
 ko,학령기,A,침실 1,800900,940900,1230900,"가구 예산입니다. 선택 러그, 기존 설비, 배송, 설치, 벽 고정재, 침구, 소품 및 대안 제품은 제외합니다."

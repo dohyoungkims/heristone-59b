@@ -1,9 +1,9 @@
 ﻿Stage,Layout,Room,Budget (KRW),Medium (KRW),High-end (KRW),Scope
-Ages 4 and 2,A,Bedroom 2,266000,393000,393000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-Ages 4 and 2,A,Bedroom 3,266000,393000,393000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-Ages 4 and 2,A,Bedroom 1,800900,940900,1230900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-Ages 4 and 2,A,Living room,500500,684600,1471800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-Ages 4 and 2,A,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+Ages 4 and 2,A,Bedroom 2,266000,393000,393000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+Ages 4 and 2,A,Bedroom 3,266000,393000,393000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+Ages 4 and 2,A,Bedroom 1,800900,940900,1230900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+Ages 4 and 2,A,Living room,500500,684600,1471800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+Ages 4 and 2,A,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
 Ages 4 and 2,A,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 Ages 4 and 2,A,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 Ages 4 and 2,A,En-suite,0,0,0,No priced items. Existing fixtures and optional goods excluded.
@@ -11,12 +11,12 @@ Ages 4 and 2,A,Utility room,0,0,0,No priced items. Existing fixtures and optiona
 Ages 4 and 2,A,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 Ages 4 and 2,A,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 Ages 4 and 2,A,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
-Ages 4 and 2,A,Apartment subtotal,1979900,2558000,4163700,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-Ages 4 and 2,B,Bedroom 2,169000,169000,169000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-Ages 4 and 2,B,Bedroom 3,385900,385900,385900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-Ages 4 and 2,B,Bedroom 1,734900,874900,1164900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-Ages 4 and 2,B,Living room,810200,994200,1814500,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-Ages 4 and 2,B,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+Ages 4 and 2,A,Apartment subtotal,1979900,2558000,4163700,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+Ages 4 and 2,B,Bedroom 2,169000,169000,169000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+Ages 4 and 2,B,Bedroom 3,385900,385900,385900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+Ages 4 and 2,B,Bedroom 1,734900,874900,1164900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+Ages 4 and 2,B,Living room,810200,994200,1814500,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+Ages 4 and 2,B,Kitchen,146500,146500,675000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
 Ages 4 and 2,B,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 Ages 4 and 2,B,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 Ages 4 and 2,B,En-suite,0,0,0,No priced items. Existing fixtures and optional goods excluded.
@@ -24,11 +24,11 @@ Ages 4 and 2,B,Utility room,0,0,0,No priced items. Existing fixtures and optiona
 Ages 4 and 2,B,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 Ages 4 and 2,B,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 Ages 4 and 2,B,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
-Ages 4 and 2,B,Apartment subtotal,2246500,2570500,4209300,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-Ages 4 and 2,C,Bedroom 2,306000,306000,306000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-Ages 4 and 2,C,Bedroom 3,306000,306000,306000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-Ages 4 and 2,C,Bedroom 1,593800,733800,1023800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
-Ages 4 and 2,C,Living room,884900,998700,1445100,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+Ages 4 and 2,B,Apartment subtotal,2246500,2570500,4209300,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+Ages 4 and 2,C,Bedroom 2,306000,306000,306000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+Ages 4 and 2,C,Bedroom 3,306000,306000,306000,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+Ages 4 and 2,C,Bedroom 1,593800,733800,1023800,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
+Ages 4 and 2,C,Living room,884900,998700,1445100,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
 Ages 4 and 2,C,Kitchen,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 Ages 4 and 2,C,Entry,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 Ages 4 and 2,C,Hall bath,0,0,0,No priced items. Existing fixtures and optional goods excluded.
@@ -37,4 +37,4 @@ Ages 4 and 2,C,Utility room,0,0,0,No priced items. Existing fixtures and optiona
 Ages 4 and 2,C,Hall,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 Ages 4 and 2,C,Balcony,0,0,0,No priced items. Existing fixtures and optional goods excluded.
 Ages 4 and 2,C,Service bay,0,0,0,No priced items. Existing fixtures and optional goods excluded.
-Ages 4 and 2,C,Apartment subtotal,2090700,2344500,3080900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. Cot, junior bed and their bedding excluded pending family review."
+Ages 4 and 2,C,Apartment subtotal,2090700,2344500,3080900,"Furniture only. Excludes optional rugs, fixtures, freight, fitting, anchors, bedding, decor and alternatives. The low toddler bed, junior bed and their bedding are shown separately pending family review."
