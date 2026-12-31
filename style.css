@@ -1293,3 +1293,179 @@ dialog.cart [data-cart-remove]{min-width:34px;min-height:34px}
  .actions .quickPlan{padding-inline:5px}
  .cartLink .qtyBadge:not([hidden]){padding-inline:3px;min-width:15px;height:15px;font-size:10px}
 }
+
+.dining-drawing {
+ container-type:inline-size;
+ min-width:0;
+ color:#302e28;
+ line-height:1.42;
+ font-variant-numeric:tabular-nums;
+}
+.dining-drawing svg.dd-plan {
+ display:block;
+ width:100%;
+ height:auto;
+ max-height:460px;
+ border:1px solid #dcd6cb;
+ border-radius:3px;
+ background:#f7f4ee;
+}
+.dining-drawing .dd-plan text {
+ font-family:inherit;
+ font-weight:550;
+ letter-spacing:-.018em;
+}
+.dining-drawing .dd-plan .dd-number {font-size:186px;font-weight:650}
+.dining-drawing .dd-plan .dd-label {font-size:167px}
+.dining-drawing .dd-plan .dd-compact {font-size:148px;letter-spacing:-.03em}
+.dining-drawing .dd-plan .dd-size {
+ font-size:168px;
+ font-weight:670;
+ letter-spacing:-.035em;
+ paint-order:stroke;
+ stroke:#fffcf5;
+ stroke-width:31px;
+ stroke-linejoin:round;
+}
+.dining-drawing .dd-plan .dd-ash {stroke:#7f5b41}
+.dining-drawing .dd-plan .dd-halo {paint-order:stroke;stroke:#f7f4ee;stroke-width:52px;stroke-linejoin:round}
+.dining-drawing .dd-caption {display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap;margin:8px 0 17px;color:#6a635b;font-size:12px}
+.dining-drawing .dd-caption span:first-child {display:flex;align-items:center;gap:6px}
+.dining-drawing .dd-caption span:first-child::before {content:"";width:17px;border-top:1px dashed #425d51}
+.dining-drawing .dd-metrics {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid #dcd6cb;padding:14px 0}
+.dining-drawing .dd-metrics > div {display:grid;align-items:end;grid-template-rows:1fr auto auto;gap:1px}
+.dining-drawing .dd-metrics > div+div {padding-left:clamp(8px, 3.5cqi, 28px);border-left:1px solid #dcd6cb}
+.dining-drawing .dd-metrics span,.dining-drawing .dd-metrics small {font-size:13px;color:#6a635b}
+.dining-drawing .dd-metrics b {font-size:clamp(18px,4.4cqi,24px);line-height:1.28;font-weight:650;color:#425d51;letter-spacing:-.03em}
+.dining-drawing .dd-metrics .dd-tight b,.dining-drawing.dd-conflict > p {color:#983d1c}
+.dining-drawing > p {font-size:14px;line-height:1.55;margin:12px 0 0;color:#403b34;text-wrap:pretty}
+:lang(ko) .dining-drawing > p,:lang(ko) .dining-drawing .dd-metrics {word-break:keep-all}
+@container (max-width:385px){
+ .dining-drawing .dd-caption {font-size:11px;gap:2px 6px;margin:6px 0 12px}
+ .dining-drawing .dd-caption span:first-child::before {width:12px}
+ .dining-drawing .dd-metrics {padding:10px 0}
+ .dining-drawing .dd-metrics span,.dining-drawing .dd-metrics small {font-size:12px}
+ .dining-drawing .dd-metrics b {font-size:17px}
+ .dining-drawing .dd-metrics > div+div {padding-left:7px}
+ .dining-drawing > p {font-size:13px}
+}
+
+
+
+/* B, shared bedroom and playroom */
+header #layouts{gap:clamp(14px,2.5vw,44px)}
+header #layouts button{white-space:nowrap}
+.bDetail,.bEnd,.bBack,.bSwitch,.bTV{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px}
+.bDetail{border-bottom:1px solid var(--line);padding:0 0 8px;margin-bottom:8px}
+.bBack{margin-bottom:16px;color:var(--muted);font-size:14px}
+.bLink,.bSolid,.bChoice,.bSwitch button,.bTile{display:inline-flex;align-items:center;justify-content:center;gap:8px;line-height:1.28;text-align:center;font-weight:600;font-size:14px;cursor:pointer;min-height:40px}
+.bLink{color:#754c33}.bLink:hover{text-decoration:underline;text-underline-offset:4px}
+.bSolid{background:#36362f;color:white;padding:13px 18px;min-height:46px}
+.bSolid:hover{background:#654934}
+dialog:is(.dining,.appliances,.forecast){width:min(1160px,96vw);color:#2c2b27}
+dialog:is(.dining,.appliances,.forecast) .modalhead .right{margin-right:auto}
+dialog:is(.dining,.appliances,.forecast) .modalhead{gap:16px}
+.bSwitch{border-bottom:1px solid var(--line);margin:-8px 0 22px;gap:28px;flex-wrap:nowrap}
+.bSwitch button{color:var(--muted);padding:0 0 9px;min-height:46px;border-bottom:2px solid transparent;margin-bottom:-1px}
+.bSwitch button[aria-pressed],.bSwitch button:hover{color:#654934;border-bottom-color:currentColor}
+.bStage{display:grid;grid-template-columns:minmax(0,1.46fr) minmax(302px,1fr);gap:clamp(22px,4vw,54px);align-items:start}
+.bStage>*{min-width:0}
+.bViz{background:#f5f2eb;overflow:hidden}
+.bViz svg.bElevation{display:block;width:100%;height:auto}
+.bOver{font-size:12px;letter-spacing:.085em;text-transform:uppercase;font-weight:640;color:#765139}
+dialog .bStage h3{font:420 clamp(32px,3.5vw,49px)/1.12 var(--display);letter-spacing:-.035em;margin:9px 0}
+.bControls{font-size:15px;line-height:1.55;word-break:keep-all}
+.bControls h4{font-size:17px;margin:24px 0 10px}
+.bControls .bSolid,.bBudget .bSolid{width:100%;margin:12px 0 4px}
+.bControls>.bLink{width:100%;margin-top:2px}
+.bControls p,.bInstall p,.bSmall{line-height:1.55;margin:10px 0 14px}
+.bSmall,.bSpec,.bInstall p{font-size:14px;color:#5a564e;line-height:1.55;word-break:keep-all}
+.bSets{margin:21px 0}
+.bSets>div{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.bSets>div>span{color:#514b40;font-weight:550;font-size:13px}
+.bSets>div>div,.bTV{display:flex;gap:0;border:1px solid #d1ccbf;flex:0 0 71%;padding:3px}
+.bChoice{font-weight:570;flex:1;min-height:36px;letter-spacing:-.015em;white-space:nowrap;padding:0 7px}
+.bChoice[aria-pressed]{background:#42594f;color:#fff}
+.bChoice:hover:not([aria-pressed]){background:#f4f1eb}
+.bMoney{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:9px 0;font-size:14px;border-bottom:1px solid #dedacf;font-variant-numeric:tabular-nums}
+.bMoney b{font-weight:610}
+.bMoney:last-of-type,.bEstimate .bMoney:last-child{font-weight:640;font-size:16px;color:#334b41}
+.bBudget .bControls{padding:22px 24px;background:#f4f1eb}
+.bBudget .bTV{margin-block:10px}
+.bTable{overflow:auto}.bTable table{font-variant-numeric:tabular-nums;width:100%}
+.bTable :is(th,td){padding:10px 7px;font-size:14px;text-align:right;white-space:nowrap}
+.bTable th:first-child{text-align:left}.bTable .bPicked{background:#eceee8;color:#314c40}
+.bTable tbody tr:last-child{font-weight:680;border-top:1px solid}
+.bBudget .toolbar,dialog.shop .toolbar{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px 20px;padding:8px 0 16px}
+.bBudget .option-field,dialog.shop .option-field{display:none}
+.bProducts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px;margin:24px 0 0}
+.bProduct{min-width:0;overflow-wrap:anywhere}
+.bProducts .product{display:grid;grid-template-columns:clamp(98px,11vw,150px) minmax(0,1fr);margin:0;border-top:1px solid var(--line);padding:20px 0;column-gap:18px}
+.bProducts .product img{width:100%;height:auto;max-height:160px;object-fit:contain}
+.bProducts .product details{grid-column:1/-1}
+.bProducts .product .cardBuy{display:flex;align-items:center;flex-wrap:wrap}
+.bInstall{padding:17px 0 0;border-top:1px solid var(--line);margin:12px 0}
+.bInstall a{display:inline-flex;gap:4px;color:#6d4936;align-items:center}
+.bGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:15px 0}
+.bTile{flex-direction:column;align-items:stretch;text-align:left;padding:12px;border:1px solid var(--line);background:transparent;font-size:15px}
+.bTile[aria-current],.bTile:hover{border-color:#745438;background:#f6f1e9}
+.bTile img{width:100%;display:block;height:auto;aspect-ratio:7/5}
+.bTile>span{display:flex;justify-content:space-between;min-width:0;gap:4px;flex-wrap:wrap}
+.bTile small{font-size:13px;font-weight:450;color:#595549}
+#theatreTitle .quickLayouts button{width:auto;padding:0 9px}
+@media(max-width:1080px){
+ .bProducts .product{grid-template-columns:92px minmax(0,1fr)}
+ .bStage{gap:20px}.bBudget{grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr)}
+}
+@media(max-width:900px){
+ .bProducts{grid-template-columns:1fr;gap:0}.bProducts .product{grid-template-columns:120px minmax(0,1fr)}
+ header #layouts{display:flex;gap:14px;justify-content:space-between}
+}
+@media(max-width:775px){
+ .bStage,.bGrid{grid-template-columns:minmax(0,1fr)}
+ .bStage{gap:16px}
+ .bGrid{gap:14px}.bGrid .bTile{padding:10px}
+ .dining .bStage{display:flex;flex-direction:column;align-items:stretch}
+ .dining .bControls{display:contents}
+ .dining .bOver{display:none}
+ .dining .bControls h3{display:none}
+ .dining .bControls .bSpec{order:-3}
+ .dining .bControls .bSets{order:-2;margin:0}
+ .dining .bViz{order:-1}
+ .dining .bSets>div{margin-bottom:4px}
+ .dining .bSets>div:last-child{margin-bottom:0}
+ .dining .bControls .bSmall,.bControls .bSolid,.bControls>.bLink{margin:0}
+ .bChoice,.bSwitch button{font-size:13px}
+ .bSets>div>div{flex-basis:73%}
+ .bProducts .product{grid-template-columns:86px minmax(0,1fr);gap:12px}
+ dialog:is(.dining,.appliances,.forecast){width:100%;max-width:100%}
+ dialog:is(.dining,.appliances,.forecast) .modalhead{gap:7px}
+ dialog:is(.dining,.appliances,.forecast) .modalhead h2{font-size:clamp(18px,5.7vw,25px)}
+ .bSwitch{gap:12px;margin:-6px 0 13px;justify-content:space-between}
+ .bSwitch button{font-size:clamp(12px,3.5vw,15px);padding-bottom:4px}
+ .bTable :is(td,th){font-size:12px;padding:9px 3px}
+ .bStage .bBudget{padding:14px}
+ .bBudget .bControls{padding:15px}
+ .bBudget .toolbar{gap:8px}
+}
+@media(max-width:400px){
+ header #layouts{gap:4px}
+ header #layouts button{font-size:12px}
+ .bProducts .product{grid-template-columns:70px minmax(0,1fr)}
+ .bChoice{font-size:12px;min-height:36px;padding:0 3px}
+ .bSwitch{gap:5px}
+ .bSets>div>div{flex-basis:72%}
+}
+
+dialog.files .files>button{display:flex;align-items:center;justify-content:flex-start;text-align:left;min-height:54px;padding:12px 2px;gap:10px;border-bottom:1px solid var(--line);color:var(--ink);font-weight:580;line-height:1.3}
+dialog.files .files>button:hover{color:var(--accent)}
+.bBudget .bControls>.bLink,.bBudget .bControls>.bSolid{display:flex;justify-content:center;width:100%}
+#keepBItems button{font-size:14px;font-weight:600;color:#74432d;min-height:40px;margin-right:12px}
+.bControls .bMoney b{white-space:nowrap}
+dialog.appliances .bProducts .product .cart-inline{flex-wrap:wrap}
+#viewport #imageActions{pointer-events:none}
+#viewport #imageActions button{pointer-events:auto}
+@media(max-width:360px){
+ body:not(.wide) #viewport #imageActions{top:3px;padding:1px;right:6px}
+ body:not(.wide) #viewport.edge-pin #imageActions{right:22%}
+}
