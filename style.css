@@ -14,9 +14,9 @@ header{padding:0 var(--page);gap:22px;min-height:66px;border-bottom:1px solid va
 .brand svg{width:29px;height:32px;margin-right:3px}.brand b{color:var(--accent)}
 .segment{display:inline-flex;align-items:stretch;background:#f0f1ed;border-radius:6px;padding:3px;gap:1px;flex:none}
 .segment button{font-size:13px;min-height:30px;padding:3px 11px;border-radius:4px;color:#4d524b;white-space:nowrap}
-.segment [aria-pressed],.modes [aria-pressed]{color:var(--accent);background:white;box-shadow:0 1px 4px #232b2018}
+.segment [aria-pressed]:not([aria-pressed=false]),.modes [aria-pressed]{color:var(--accent);background:white;box-shadow:0 1px 4px #232b2018}
 .age{margin-left:auto}nav{margin-left:auto;gap:23px}nav button{height:40px}.lang button{font-size:12px;min-height:26px;padding:2px 8px}
-#layouts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:17px var(--page) 0;border:1px solid var(--line);border-radius:5px;overflow:hidden}
+#layouts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:17px var(--page) 0;border:1px solid var(--line);border-radius:5px;overflow:hidden}
 #layouts button{min-width:0;min-height:56px;justify-content:start;padding:10px clamp(11px,1.3vw,22px);gap:14px;line-height:1.08;text-align:left;font-size:clamp(15px,1.24vw,22px);letter-spacing:-.025em;border-right:1px solid var(--line)}
 #layouts button:last-child{border:0}#layouts button:not([aria-pressed]):hover,.outline:hover,.row:hover,.hot,.right button:hover,.files a:hover,nav button:hover{background:var(--tint)}
 #layouts b{font-weight:480;font-size:1.14em;color:var(--muted)}#layouts [aria-pressed]{color:white;background:var(--accent)}#layouts [aria-pressed] b{color:inherit}
@@ -85,7 +85,7 @@ dialog::backdrop{background:#17221fc2}.modalhead{position:sticky;top:0;z-index:4
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:10px 6px;text-align:right;border-bottom:1px solid var(--line)}th{font-weight:650;background:var(--tint)}th:first-child,td:first-child{text-align:left}.dimensions table{white-space:nowrap}
 .files a{display:flex;justify-content:start;border-bottom:1px solid var(--line);padding:14px 0}.files a small{margin-left:auto}
 .textpage a{margin-right:18px}.textpage h3:not(:first-child){margin-top:22px}
-.compare{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.compare section{display:flex;flex-direction:column}.compare section>button{display:flex;justify-content:space-between;flex-wrap:wrap;text-align:left;padding:8px 5px}.compare img{width:100%;aspect-ratio:7/5;border-radius:3px;object-fit:cover}.compare strong{font-size:18px}.compare p{font-size:14px;margin:4px 6px 10px}.compare small{margin:14px 5px 4px}.comp-plan{margin-top:auto;height:260px}.compare [aria-pressed],.included{color:var(--accent);background:var(--tint)}.included{font-weight:650;font-size:12px;padding:6px 15px}
+.compare{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.compare section{display:flex;flex-direction:column}.compare section>button{display:flex;justify-content:space-between;flex-wrap:wrap;text-align:left;padding:8px 5px}.compare img{width:100%;aspect-ratio:7/5;border-radius:3px;object-fit:cover}.compare strong{font-size:18px}.compare p{font-size:14px;margin:4px 6px 10px}.compare small{margin:14px 5px 4px}.comp-plan{margin-top:auto;height:260px}.compare [aria-pressed],.included{color:var(--accent);background:var(--tint)}.included{font-weight:650;font-size:12px;padding:6px 15px}
 .toolbar select,.toolbar input{border:1px solid #929991;border-radius:5px;background:white;min-height:37px;padding:8px}
 [hidden]{display:none!important}
 @media(min-width:961px) and (max-height:860px){
@@ -103,15 +103,15 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:10px 6px;
  header{gap:14px;min-height:57px}nav{gap:9px}nav span{display:none}nav button{width:30px}.age{margin-left:auto}
  #layouts button{gap:7px;font-size:14px}main{grid-template-columns:29fr 71fr}
  #details{grid-column:1/-1;border-left:none;border-top:1px solid var(--line);overflow:visible;max-height:none;padding:21px 0 0}
- #details h1{max-width:640px}#details .row{font-size:15px;gap:12px}.compare,.shop-grid,.products{grid-template-columns:1fr 1fr}
+ #details h1{max-width:640px}#details .row{font-size:15px;gap:12px}.shop-grid,.products{grid-template-columns:1fr 1fr}
  .shop-grid{display:flex;flex-direction:column}.shop-grid aside{order:-1;position:static}.placement{gap:15px}.product{display:block}.product img{width:100px;max-width:100%}
 }
 @media(max-width:700px){
  :root{--page:15px}header{flex-wrap:wrap;padding:11px var(--page);gap:8px;min-height:0}
  .brand{font-size:18px}.brand svg{width:24px;height:27px}.age{order:5;width:100%}.age button{flex:1}.lang button{padding:2px 7px}
  nav{gap:3px}.map{min-height:0;width:100%;height:390px;flex:none;margin:10px 0}
- #layouts{margin:10px var(--page) 0;grid-template-columns:1fr 1fr}
- #layouts button{min-height:42px;border-bottom:1px solid var(--line);padding:7px 9px;gap:8px;font-size:14px}#layouts button:nth-child(even){border-right:none}#layouts button:nth-child(n+3){border-bottom:none}
+ #layouts{margin:10px var(--page) 0;grid-template-columns:repeat(3,minmax(0,1fr))}
+ #layouts button{min-height:58px;padding:8px 3px;gap:5px;font-size:13px;flex-direction:column;justify-content:center;text-align:center}#layouts button span{line-height:1.14}
  #layouts b{font-size:17px}main{display:flex;flex-direction:column;margin:14px var(--page) 0;gap:18px}
  #plan{order:2;border:1px solid var(--line);padding:15px;border-radius:6px}
  #details{order:3;padding-top:14px}
@@ -125,7 +125,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:10px 6px;
  .modalhead,.paper{padding:14px 16px}.modalhead h2,.placement h2{font-size:19px}.paper{padding-bottom:44px}
  .products,.placement,.compare{grid-template-columns:1fr}.locate{height:210px}.product{display:grid;grid-template-columns:25% minmax(0,1fr);gap:8px}.product img{width:100%}
  .toolbar{gap:7px}.sumtotal{font-size:17px}td,th{font-size:11.5px;padding:9px 3px}
- .compare{grid-template-columns:1fr 1fr;gap:15px}.comp-plan{height:185px}.compare section>button{font-size:12px}.compare strong{font-size:15px}
+ .compare{grid-template-columns:minmax(0,1fr);gap:24px}.comp-plan{height:185px}.compare section>button{font-size:12px}.compare strong{font-size:15px}
  .wide #center{padding:15px}.map-foot{text-align:center}.wide #viewTools{display:grid}
 }
 @media(max-width:385px){
